@@ -58,3 +58,4 @@ rutaai/
 
 - **Backend**: Python 3.12, Flask, scikit-learn, pandas, numpy
 - **Frontend**: HTML5, CSS3, JavaScript, Leaflet.js 1.9.4, CartoDB tiles
+# RUTAAI
